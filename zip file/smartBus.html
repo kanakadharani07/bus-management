@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSU</title>
+    <link rel="stylesheet" href="smartBus.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <section class="header">
+         <nav>
+            <div class="sub-headding">
+                <div class="head-1">
+                   <a href=""><img src="image/logo3.png"></a>
+                </div>
+                <div class="head-2">
+                   <h1>SMART BUS</h1>
+                </div>
+            </div>
+        
+            <div class="nav-lists" id="navlink">
+                <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+                <ul> 
+                   <li><a href="smartBus.html">HOME</a></li>
+                   <li><a href="about.html">ABOUT</a></li>
+                   <li><a href="tracking.html">TRACKING</a></li>
+                   <!-- <li><a href="blog.html">SERVICES</a></li> -->
+                   <li><a href="contact.html">CONTACTS</a></li> 
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars" onclick="showMenue()"></i>
+         </nav>
+
+    <!-- <div class="text-box">
+        <h1>SMART BUS AUTOMATION</h1>
+        <p>Academics of DSU is, essentially multidisciplinary, offering four major streams initially: Medicine, Paramedical,Engineering & Technology and Agricultural Sciences.</p>
+        <a href="">Visit Us To Know More</a>
+
+    </div>   -->
+
+
+    <main class="hero" role="main" aria-label="Live bus tracking hero">
+    <div class="wrap">
+      <h1>SMART BUS AUTOMATION</h1>
+      <p class="lead">Type a location below and select it from the suggestions. Click <strong>Go</strong> or press <strong>Enter</strong> to open the linked page.</p>
+
+        <main>
+     <div class="find-location">     
+    <div class="search-container" role="search" aria-label="Search location">
+  
+      <input
+        type="text"
+        id="search"
+        placeholder="Search location..."
+        autocomplete="off"
+        aria-autocomplete="list"
+        aria-controls="results"
+        aria-expanded="false"
+        aria-activedescendant=""
+      />
+     
+      <div id="results" role="listbox" aria-label="Search suggestions">
+        <div class="result-item" role="option" data-key="KULITHALAI">KULITHALAI</div>
+        <div class="result-item" role="option" data-key="KARUR">KARUR</div>
+        <div class="result-item" role="option" data-key="TRICHY">TRICHY</div>
+        <div class="result-item" role="option" data-key="PETAVAITHALAI">PETAVAITHALAI</div>
+        <div class="result-item" role="option" data-key="MUSIRI">MUSIRI</div>
+        <div class="result-item" role="option" data-key="TRICHY-LOCAL">TRICHY (LOCAL)</div>
+        <div class="result-item" role="option" data-key="KK-NAGAR">KK. NAGAR</div>
+        <div class="result-item" role="option" data-key="KARUR-LOCAL">KARUR (LOCAL)</div>
+      </div>
+      
+    </div>
+    <div class="go-button">
+    <button id="searchBtn" aria-label="Search and open details">Go</button>
+    </div>
+    </div>
+  </main>
+
+  <!-- Popup Overlay Modal -->
+  <div id="place-overlay" class="overlay" role="dialog" aria-modal="true" aria-labelledby="place-title" aria-describedby="place-details">
+    <div class="overlay-content">
+      <div class="overlay-img">
+        <img id="place-img" src="image/busLogo.png" alt="image" />
+      </div>
+      <div class="overlay-text">
+        <button class="close-btn" id="close-place-overlay" aria-label="Close details overlay">&times;</button>
+        <h2 id="place-title">Place Title</h2>
+        <div id="place-details"></div>
+        <div class="bus-container" id="bus-container"></div>
+        
+      </div>
+    </div>
+  </div>
+
+
+      <div class="note">Tip: Click a suggestion to choose it; use arrow keys to navigate suggestions and press Enter to open.</div>
+    </div>
+  </main>
+ 
+</section>
+
+  
+    <!-- features -->
+
+    <div class="section">
+        <h2>BUS TRACKING</h2>
+       <div class="content">  
+            <div class="col-content">
+               
+               <p>Track your college bus in real time with GPS-based monitoring. Stay informed about the exact location and estimated arrival time for better planning and safety.</p>
+               <ul>
+                     <li>Students often wait 10–15 minutes for the college bus.</li>
+                     <li>5 minutes before the bus arrives at the designated point</li>
+                     <li>GPS devices installed on buses for real-time tracking.
+</li>
+                     <li>Students can know the exact arrival time.
+</li>
+                     <li>Helps plan better and save waiting time.</li>
+
+               </ul>
+            </div>
+            <div class="image">
+            <img src="image/tracking.png" alt="Family Image">
+            </div>
+        </div>
+
+        <h2>RFID CARD</h2>  
+        <div class="content">
+            <div class="image">
+            <img src="image/rfId.jpg" alt="Family Image">
+            </div>
+            <div class="col-content">  
+                 
+               <p>Experience hassle-free entry to college buses using advanced RFID card technology. Keep your journey secure while enabling swift verification and automated attendance.
+</p>
+               <ul>
+                     <li>Each student has an RFID card linked to bus fee payment.
+</li>
+                     <li>Students must scan their card to enter the bus.
+</li>
+                     <li>Same card scanned twice → buzzer sounds twice.
+</li>
+                     <li>
+Motion sensor detects entry without scanning → buzzer alert.</li>
+
+               </ul>
+            </div>
+            
+        </div>
+        
+         <h2>EMERGENCY NOTIFICATION</h2>
+        <div class="content">
+            <div class="col-content">
+               <p>Activate the emergency buzzer to send real-time alerts directly to the college authorities. Ensure immediate response during emergencies, keeping students and staff protected.
+</p>
+               <ul>
+                     <li>Vibration sensor detects bus accidents.</li>
+                     <li>Automatic notification sent to college management.</li>
+                     <li>Notification includes bus number, GPS location, and type of emergency.</li>
+                  
+               </ul>
+            </div>
+            <div class="image">
+            <img src="image/accidentNotification.jpg" alt="Family Image">
+            </div>
+        </div>
+    </div>
+
+
+   <!-- WHY CHOOSE US -->
+
+  <SECtion class="choose">
+      <div class="section-title">WHY CHOOSE US?</div>
+
+       <div class="why-choose-container">
+              <div class="why-box">
+                     <div class="info">
+                            <h3>Real-Time Safety And Security</h3>
+                            <p>Real-Time Safety and Security
+                            SmartBus’s advanced tracking platform monitors college buses in real time, ensuring students’ journeys are safe from
+                            start to finish. Immediate emergency alerts and geo-fencing keep students protected, while quick responses in unexpected
+                            situations provide peace of mind to both parents and college staff.</p>
+                     </div>
+                     <img src="image/choose-1.png">
+              </div>
+              <div class="why-box">
+                     <div class="info">
+                            <h3>Transparent Communication and Alerts</h3>
+                            <p>Our system delivers instant notifications for emergencies, delays, and schedule changes directly to smartphones.
+                            Students and parents stay informed about bus arrivals, route deviations, and late fee reminders—reducing anxiety and
+                            building confidence in our services.</p>
+                            
+                     </div>
+                     <img src="image/choose-2.png">
+              </div>
+              <div class="why-box">
+                     <div class="info">
+                            <h3>Efficient Fee And Attendance Management</h3>
+                            <p>SmartBus simplifies fee reminders and attendance tracking for colleges. Automated late-fee alerts, attendance updates,
+                            and payment reminders reduce manual work, minimize errors, and ensure transparent communication with students.</p>
+                     </div>
+                     <img src="image/choose-3.png">
+              </div>
+              <div class="why-box">
+                     <div class="info">
+                            <h3>User-Friendly Experience and Data Security</h3>
+                            <p>All features are accessible on both web and mobile apps, with simple interfaces designed for students, parents, and
+                            staff. We ensure robust security for all personal and payment data, strictly adhering to privacy regulations to protect
+                            users at every step.<br><BR>
+                            
+                            SmartBus is committed to the wellbeing and convenience of students and their families, delivering a reliable, secure,
+                            and modern solution to college transport challenges.</p>
+                     </div>
+                     <img src="image/choose-4.png">
+              </div>
+       </div>
+  </SECtion>
+
+
+          <!-- contact -->
+
+<!-- <section class="about">
+  <div class="about-us">
+    <h3>Contact Us</h3>
+    <div class="contact">
+       <div class="location">
+            <div class="adderes">
+               <i class="fa-solid fa-location-dot"></i>
+               <p>&nbsp;&nbsp;&nbsp;NH-45, Trichy Chennai Trunk Road,
+               Samayapuram (Near Samayapuram Toll Plaza),
+               Tiruchirappalli - 621 112.
+               Tamil Nadu,
+               India.</p>
+            </div>
+            <div class="adderes">
+                <i class="fa-solid fa-phone"></i>
+                <p>&nbsp;&nbsp;&nbsp;TollFreeNumber:1800-5322-222</p>
+            </div>
+            <div class="adderes">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <p>&nbsp;&nbsp;&nbsp;+91 70944 58021 | 70944 58022</p>
+            </div>
+            <div class="adderes">
+                <i class="fa-solid fa-envelope"></i>
+                <p>&nbsp;&nbsp;&nbsp;bspenquiry@dsuniversity.ac.in</p>
+            </div>
+            <div class="adderes">
+                <i class="fa-solid fa-earth-americas"></i>
+                <p>&nbsp;&nbsp;&nbsp; www.dsuniversity.ac.in</p>
+            </div>
+         
+       </div>
+       <div class="logo">
+          <ul>
+           <li><i class="fa-brands fa-facebook"></i></li>
+           <li><i class="fa-brands fa-twitter"></i></li>
+           <li><i class="fa-brands fa-instagram"></i></li>
+           <li><i class="fa-brands fa-youtube"></i></li>
+           <li><i class="fa-brands fa-linkedin"></i></li>
+           <li><i class="fa-brands fa-whatsapp"></i></li>
+          </ul>
+       </div>
+       
+    </div>
+  </div>
+    <div class="external">
+        
+    </div>
+    <div class="footer">
+        <p>© Copyright 2024 - All Rights Reserved | Designed & Maintained by DSU - Trichy</p>
+    </div>
+
+</section>
+
+     -->
+
+      <!-- fontawesome -->  
+  
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-column">
+      <h2>FLASH <span>GPS</span></h2>
+      <p>The complete GPS tracking solution for your business and personal use.</p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-column">
+      <h3>Contact Us</h3>
+      <ul>
+        <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+        <li><i class="fas fa-phone-alt"></i> +254 700 123 456</li>
+        <li><i class="fas fa-envelope"></i> info@flashgps.com</li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="smartBus.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="tracking.html">Tracking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>#Flash GPS</h3>
+      <p>Rated <strong>4.8/5</strong> on Google Reviews</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Flash GPS. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<!-- Font Awesome -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous">
+
+</script>    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                            <!--JAVA SCRIPT -->
+    <script src="smartBus.js">
+         
+    </script>
+
+    <!-- Example Chatbot Message
+<div class="chatbot-message">
+  <span id="messageText">Your next bus is at 4:45 PM.</span>
+  <button onclick="textToSpeechWithElevenLabs(document.getElementById('messageText').innerText)">
+    🔊
+  </button>
+</div> -->
+
+
+</body>
+</html>

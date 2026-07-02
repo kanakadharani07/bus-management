@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSU</title>
+    <link rel="stylesheet" href="tracking.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <section class="header">
+        <nav>
+                  <div class="sub-headding">
+                <div class="head-1">
+                   <a href=""><img src="image/logo3.png"></a>
+                </div>
+                <div class="head-2">
+                   <h1>SMART BUS</h1>
+                </div>
+            </div>
+
+            <div class="nav-lists" id="navlink">
+                <i class="fa-solid fa-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="smartBus.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="tracking.html">TRACKING</a></li>
+                    <!-- <li><a href="blog.html">BLOGS</a></li> -->
+                    <li><a href="contact.html">CONTACTS</a></li>
+                </ul>
+            </div>
+            <!-- http://127.0.0.1:5501/copy/smartBus.html -->
+            <i class="fa-solid fa-bars" onclick="showMenue()"></i>
+        </nav>
+         <h2>Tracking</h2>
+</section>
+<section class="card-section">
+<div class="container">
+    <div class="control">
+  <input type="text" placeholder="Find Your Location...." id="search" />
+  <button id="find-btn">Find</button>
+</div>
+  <div class="row">
+
+    <div class="box col-12 col-sm-6 col-md-3 col-lg-3" data-item="icecream">
+      <div class="card">
+        <img src="image/bus-1.jpg" alt="Bus Image">
+        <div class="card-content">
+          <div class="bus-name">KARUR</div>
+          <div class="route">
+            <span>College</span>
+            <div class="arrow">→</div>
+            <span>Karur</span>
+          </div>
+          <div class="button-section">
+   <a href="http://10.160.8.18/"> <button>Find Location</button></a>
+    </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Repeat cards below as needed, e.g. 50 times -->
+
+    <div class="box col-12 col-sm-6 col-md-3 col-lg-3" data-item="pizza">
+      <div class="card">
+        <img src="image/bus-2.png" alt="Pizza Image">
+        <div class="card-content">
+          <div class="bus-name">KULITHALAI</div>
+          <div class="route">
+            <span>College</span>
+            <div class="arrow">→</div>
+            <span>Kulithalai</span>
+          </div>
+          <div class="button-section">
+   <a href="http://10.160.8.18/"> <button>Find Location</button></a>
+    </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="box col-12 col-sm-6 col-md-3 col-lg-3" data-item="cake">
+      <div class="card">
+        <img src="image/bus-3.png" alt="Cake Image">
+        <div class="card-content">
+          <div class="bus-name">PETAVAITHALAI</div>
+          <div class="route">
+            <span>College</span>
+            <div class="arrow">→</div>
+            <span>petavaithalai</span>
+          </div>
+          <div class="button-section">
+   <a href="http://10.160.8.18/"> <button>Find Location</button></a>
+    </div>
+        </div>
+      </div>
+    </div>
+
+     <div class="box col-12 col-sm-6 col-md-3 col-lg-3" data-item="cake">
+      <div class="card">
+        <img src="image/bus-5.png" alt="Cake Image">
+        <div class="card-content">
+          <div class="bus-name">TRICHY-LOCAL</div>
+          <div class="route">
+            <span>College</span>
+            <div class="arrow">→</div>
+            <span>Trichy(LOCAL)</span>
+          </div>
+          <div class="button-section">
+   <a href="http://10.160.8.18/"> <button>Find Location</button></a>
+    </div>
+        </div>
+      </div>
+    </div>
+
+     <div class="box col-12 col-sm-6 col-md-3 col-lg-3" data-item="icecream">
+      <div class="card">
+        <img src="image/bus-1.jpg" alt="Bus Image">
+        <div class="card-content">
+          <div class="bus-name">KARUR</div>
+          <div class="route">
+            <span>College</span>
+            <div class="arrow">→</div>
+            <span>Karur</span>
+          </div>
+          <div class="button-section">
+   <a href="http://10.160.8.18/"> <button>Find Location</button></a>
+    </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Repeat cards below as needed, e.g. 50 times -->
+
+    <div class="box col-12 col-sm-6 col-md-3 col-lg-3" data-item="pizza">
+      <div class="card">
+        <img src="image/bus-2.png" alt="Pizza Image">
+        <div class="card-content">
+          <div class="bus-name">KULITHALAI</div>
+          <div class="route">
+            <span>College</span>
+            <div class="arrow">→</div>
+            <span>Kulithalai</span>
+          </div>
+          <div class="button-section">
+   <a href="http://10.160.8.18/"> <button>Find Location</button></a>
+    </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="box col-12 col-sm-6 col-md-3 col-lg-3" data-item="cake">
+      <div class="card">
+        <img src="image/bus-3.png" alt="Cake Image">
+        <div class="card-content">
+          <div class="bus-name">PETAVAITHALAI</div>
+          <div class="route">
+            <span>College</span>
+            <div class="arrow">→</div>
+            <span>petavaithalai</span>
+          </div>
+          <div class="button-section">
+   <a href="http://10.160.8.18/"> <button>Find Location</button></a>
+    </div>
+        </div>
+      </div>
+    </div>
+
+     <div class="box col-12 col-sm-6 col-md-3 col-lg-3" data-item="cake">
+      <div class="card">
+        <img src="image/bus-5.png" alt="Cake Image">
+        <div class="card-content">
+          <div class="bus-name">TRICHY-LOCAL</div>
+          <div class="route">
+            <span>College</span>
+            <div class="arrow">→</div>
+            <span>Trichy(LOCAL)</span>
+          </div>
+          <div class="button-section">
+   <a href="http://10.160.8.18/"> <button>Find Location</button></a>
+    </div>
+        </div>
+      </div>
+    </div>
+
+
+     <div class="box col-12 col-sm-6 col-md-3 col-lg-3" data-item="cake">
+      <div class="card">
+        <img src="image/bus-8.png" alt="Cake Image">
+        <div class="card-content">
+          <div class="bus-name">THANJAVUR</div>
+          <div class="route">
+            <span>College</span>
+            <div class="arrow">→</div>
+            <span>Thanjavur</span>
+          </div>
+          <div class="button-section">
+   <a href="http://10.160.8.18/"> <button>Find Location</button></a>
+    </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+</section>
+
+    <section class="about"> 
+        <div class="about-us">
+            <h3>Contact Us</h3>
+            <div class="contact">
+                <div class="location">
+                    <div class="adderes">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>&nbsp;&nbsp;&nbsp;NH-45, Trichy Chennai Trunk Road,
+                            Samayapuram (Near Samayapuram Toll Plaza),
+                            Tiruchirappalli - 621 112.
+                            Tamil Nadu,
+                            India.</p>
+                    </div>
+                    <div class="adderes">
+                        <i class="fa-solid fa-phone"></i>
+                        <p>&nbsp;&nbsp;&nbsp;TollFreeNumber:1800-5322-222</p>
+                    </div>
+                    <div class="adderes">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                        <p>&nbsp;&nbsp;&nbsp;+91 70944 58021 | 70944 58022</p>
+                    </div>
+                    <div class="adderes">
+                        <i class="fa-solid fa-envelope"></i>
+                        <p>&nbsp;&nbsp;&nbsp;bspenquiry@dsuniversity.ac.in</p>
+                    </div>
+                    <div class="adderes">
+                        <i class="fa-solid fa-earth-americas"></i>
+                        <p>&nbsp;&nbsp;&nbsp; www.dsuniversity.ac.in</p>
+                    </div>
+
+                </div>
+                <div class="logo">
+                    <ul>
+                        <li><i class="fa-brands fa-facebook"></i></li>
+                        <li><i class="fa-brands fa-twitter"></i></li>
+                        <li><i class="fa-brands fa-instagram"></i></li>
+                        <li><i class="fa-brands fa-youtube"></i></li>
+                        <li><i class="fa-brands fa-linkedin"></i></li>
+                        <li><i class="fa-brands fa-whatsapp"></i></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+        <div class="external">
+
+        </div>
+        <div class="footer">
+            <p>© Copyright 2024 - All Rights Reserved | Designed & Maintained by DSU - Trichy</p>
+        </div>
+
+    </section> 
+
+
+    <!--JAVA SCRIPT -->
+    <script>
+        var navlink = document.getElementById("navlink");
+        function showMenue() {
+            navlink.style.right = "0";
+        }
+        function hideMenu() {
+            navlink.style.right = "-200px";
+        }
+            //  card
+             const searchInput = document.getElementById('search');
+  const cards = document.querySelectorAll('.box');
+
+  searchInput.addEventListener('input', function() {
+    const filter = this.value.toLowerCase();
+
+    cards.forEach(card => {
+      const busName = card.querySelector('.bus-name').textContent.toLowerCase();
+      if (busName.includes(filter)) {
+        card.style.display = '';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+    </script>
+  
+</body>
+
+</html>
